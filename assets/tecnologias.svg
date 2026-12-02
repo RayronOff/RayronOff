@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="270" viewBox="0 0 720 270" role="img" aria-label="Tecnologias presentes nos repositórios pessoais">
+  <rect width="720" height="270" rx="16" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+  <text x="28" y="48" fill="#e6edf3" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="23" font-weight="700">Tecnologias</text>
+  <rect x="28" y="66" width="660" height="12" rx="6" fill="#21262d"/>
+  <g>
+    <rect x="28" y="66" width="157" height="12" fill="#f1e05a"/>
+    <rect x="185" y="66" width="147" height="12" fill="#563d7c"/>
+    <rect x="332" y="66" width="147" height="12" fill="#3178c6"/>
+    <rect x="479" y="66" width="136" height="12" fill="#e34c26"/>
+    <rect x="615" y="66" width="52" height="12" fill="#336791"/>
+    <rect x="667" y="66" width="21" height="12" rx="6" fill="#4f5d95"/>
+    <circle cx="677" cy="72" r="3" fill="#ffffff">
+      <animate attributeName="opacity" values="0.15;1;0.15" dur="2.5s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#c9d1d9">
+    <circle cx="34" cy="116" r="6" fill="#f1e05a"/><text x="48" y="121">JavaScript 100%</text>
+    <circle cx="374" cy="116" r="6" fill="#e34c26"/><text x="388" y="121">HTML 86,7%</text>
+    <circle cx="34" cy="152" r="6" fill="#563d7c"/><text x="48" y="157">CSS 93,3%</text>
+    <circle cx="374" cy="152" r="6" fill="#336791"/><text x="388" y="157">PLpgSQL 33,3%</text>
+    <circle cx="34" cy="188" r="6" fill="#3178c6"/><text x="48" y="193">TypeScript 93,3%</text>
+    <circle cx="374" cy="188" r="6" fill="#4f5d95"/><text x="388" y="193">PHP 13,3%</text>
+  </g>
+  <text x="28" y="242" fill="#6e7681" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12">Presença em repositórios pessoais</text>
+</svg>
