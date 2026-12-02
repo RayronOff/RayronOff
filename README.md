@@ -46,11 +46,11 @@ Full-stack developer focado em **Next.js**, **TypeScript** e automação. Atuo e
 
 ## 🚀 Projetos
 
-[![cybersecurity-labs](assets/project-card.svg)](https://github.com/RayronOff/cybersecurity-labs)
-
 <div align="center">
-  <img src="assets/projects.svg" alt="Projetos em produção" width="100%" />
+  <img src="assets/projetos.svg" alt="Projetos" width="100%" />
 </div>
+
+[Ver cybersecurity-labs no GitHub](https://github.com/RayronOff/cybersecurity-labs)
 
 ## 📫 Contato
 
