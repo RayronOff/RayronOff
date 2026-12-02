@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="196" viewBox="0 0 720 196" role="img" aria-label="Projeto cybersecurity-labs">
+  <rect width="720" height="196" rx="16" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+  <rect x="24" y="24" width="104" height="24" rx="12" fill="#123a2a"/>
+  <text x="76" y="41" text-anchor="middle" fill="#3fb950" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" font-weight="700">PÚBLICO</text>
+  <text x="24" y="86" fill="#e6edf3" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="25" font-weight="700">cybersecurity-labs</text>
+  <text x="24" y="118" fill="#8b949e" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15">Caderno público de estudos práticos em segurança.</text>
+  <text x="24" y="140" fill="#8b949e" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15">Write-ups objetivos, sem flags e sem tutoriais.</text>
+  <rect x="24" y="158" width="86" height="24" rx="12" fill="#1f2d3d"/>
+  <text x="67" y="175" text-anchor="middle" fill="#79c0ff" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12">Markdown</text>
+  <rect x="120" y="158" width="118" height="24" rx="12" fill="#1f2d3d"/>
+  <text x="179" y="175" text-anchor="middle" fill="#79c0ff" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12">GitHub Actions</text>
+  <text x="24" y="192" fill="#58a6ff" font-family="Consolas, Menlo, monospace" font-size="12">github.com/RayronOff/cybersecurity-labs</text>
+</svg>
