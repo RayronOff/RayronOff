@@ -12,38 +12,39 @@
 
 ## 👋 Sobre
 
-Full-stack developer e entusiasta de automação. Entrego sistemas web do front ao back — interfaces, APIs, CRM, sistemas de disparo e integrações — e estou iniciando, de forma documentada, minha jornada em cybersecurity.
+Full-stack developer focado em **Next.js**, **TypeScript** e automação. Atuo em sistemas web para bancos e fintechs — interfaces, APIs, splits, gateways e integrações de pagamento — além de produtos próprios como clube de benefícios, CRM e operações de delivery.
 
 ## 🧰 Stack principal
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=ts,react,nextjs,vite,tailwind,nodejs,go,php,docker,git,github&theme=dark" alt="Stack principal" />
+  <img src="https://skillicons.dev/icons?i=ts,nextjs,react,tailwind,nodejs,php,postgresql,supabase,n8n,docker,git,github&theme=dark" alt="Stack principal" />
 </div>
 
-| Front-end | Back-end e dados | Automação |
+| Front-end | Back-end e dados | Automação e integrações |
 | --- | --- | --- |
-| TypeScript, React, Next.js, Vite, Tailwind CSS, Radix/shadcn | Node.js, Go, PHP, SQL, APIs REST | n8n, automações com IA, WhatsApp, pagamentos |
+| TypeScript, Next.js, React, Vite, Tailwind CSS, Radix/shadcn | Node.js, PHP, PostgreSQL, Supabase, SQL, APIs REST | n8n, WhatsApp, gateways de pagamento, splits, CRM |
 
 **Ferramentas:**
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white) ![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white) ![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=black)
 
-## 📊 Linguagens mais usadas
+## 📊 Linguagens e tecnologias
 
 <div align="center">
-  <img src="assets/languages.svg" alt="Linguagens mais usadas" width="100%" />
+  <img src="assets/languages.svg" alt="Áreas de atuação" width="100%" />
 </div>
 
-> Dados dos repositórios pessoais. Projetos privados não aparecem nas estatísticas públicas do GitHub.
+> Projetos produtivos, dentro e fora do GitHub.
 
 ## 📚 Currently learning
 
-- [x] VirtualBox — redes e virtualização (laboratório concluído)
-- [ ] Linux — fundamentos
-- [ ] Redes — fundamentos
-- [ ] Docker — primeiros passos
-- [ ] Git — em aprofundamento
-- [ ] Pentest — fundamentos em laboratório
+- [x] Next.js e TypeScript em projetos produtivos
+- [x] VirtualBox — fundamentos de redes e virtualização
+- [ ] PostgreSQL — modelagem e consultas avançadas
+- [ ] Arquitetura de pagamentos — splits, gateways e antifraude
+- [ ] Docker para ambientes reproduzíveis
+- [ ] Git em aprofundamento
+- [ ] Fundamentos de segurança em laboratório autorizado
 
 ## 🚀 Projetos
 
@@ -51,7 +52,11 @@ Full-stack developer e entusiasta de automação. Entrego sistemas web do front 
   [![cybersecurity-labs](assets/project.svg)](https://github.com/RayronOff/cybersecurity-labs)
 </div>
 
-Projetos privados: sistemas web full-stack, automações com n8n, CRM, clube de benefícios, landing pages e integrações — detalhes sob demanda.
+<div align="center">
+  <img src="assets/projects.svg" alt="Projetos em produção" width="100%" />
+</div>
+
+Projetos privados, inclusive fora do GitHub. Detalhes sob demanda.
 
 ## 📫 Contato
 
