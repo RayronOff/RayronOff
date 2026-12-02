@@ -33,7 +33,7 @@ Full-stack developer focado em **Next.js**, **TypeScript** e automação. Atuo e
 ## 📊 Tecnologias
 
 <div align="center">
-  <img src="assets/stack.svg" alt="Tecnologias" width="100%" />
+  <img src="assets/tecnologias.svg" alt="Tecnologias" width="100%" />
 </div>
 
 ## 📚 Currently learning
