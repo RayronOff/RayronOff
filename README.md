@@ -33,7 +33,7 @@ Full-stack developer focado em **Next.js**, **TypeScript** e automação. Atuo e
 ## 📊 Tecnologias
 
 <div align="center">
-  <img src="assets/tecnologias.svg" alt="Tecnologias" width="100%" />
+  <img src="assets/stack.svg" alt="Tecnologias" width="100%" />
 </div>
 
 ## 📚 Currently learning
@@ -44,10 +44,10 @@ Full-stack developer focado em **Next.js**, **TypeScript** e automação. Atuo e
 - Git em aprofundamento
 - Fundamentos de segurança em laboratório autorizado
 
-## 🚀 Projetos
+## 💼 Projetos
 
 <div align="center">
-  <img src="assets/projetos.svg" alt="Projetos" width="100%" />
+  <img src="assets/portfolio.svg" alt="Projetos" width="100%" />
 </div>
 
 [Ver cybersecurity-labs no GitHub](https://github.com/RayronOff/cybersecurity-labs)
