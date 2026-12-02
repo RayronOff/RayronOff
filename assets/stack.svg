@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="300" viewBox="0 0 720 300" role="img" aria-label="Tecnologias que uso em projetos produtivos">
+  <rect width="720" height="300" rx="16" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+  <text x="28" y="48" fill="#e6edf3" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="23" font-weight="700">Tecnologias</text>
+  <rect x="28" y="66" width="660" height="12" rx="6" fill="#21262d"/>
+  <g>
+    <rect x="28" y="66" width="82" height="12" fill="#3178c6"/>
+    <rect x="110" y="66" width="83" height="12" fill="#000000" stroke="#30363d" stroke-width="1"/>
+    <rect x="193" y="66" width="82" height="12" fill="#61dafb"/>
+    <rect x="275" y="66" width="83" height="12" fill="#06b6d4"/>
+    <rect x="358" y="66" width="82" height="12" fill="#339933"/>
+    <rect x="440" y="66" width="83" height="12" fill="#336791"/>
+    <rect x="523" y="66" width="82" height="12" fill="#3ecf8e"/>
+    <rect x="605" y="66" width="83" height="12" rx="6" fill="#ea4b71"/>
+    <circle cx="642" cy="72" r="3" fill="#ffffff">
+      <animate attributeName="opacity" values="0.15;1;0.15" dur="2.5s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" fill="#c9d1d9">
+    <circle cx="34" cy="116" r="6" fill="#3178c6"/><text x="48" y="121">TypeScript</text>
+    <circle cx="374" cy="116" r="6" fill="#339933"/><text x="388" y="121">Node.js</text>
+    <circle cx="34" cy="150" r="6" fill="#000000" stroke="#30363d"/><text x="48" y="155">Next.js</text>
+    <circle cx="374" cy="150" r="6" fill="#336791"/><text x="388" y="155">PostgreSQL</text>
+    <circle cx="34" cy="184" r="6" fill="#61dafb"/><text x="48" y="189">React</text>
+    <circle cx="374" cy="184" r="6" fill="#3ecf8e"/><text x="388" y="189">Supabase</text>
+    <circle cx="34" cy="218" r="6" fill="#06b6d4"/><text x="48" y="223">Tailwind CSS</text>
+    <circle cx="374" cy="218" r="6" fill="#ea4b71"/><text x="388" y="223">n8n</text>
+  </g>
+  <text x="28" y="270" fill="#6e7681" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12">Uso em projetos produtivos</text>
+</svg>
