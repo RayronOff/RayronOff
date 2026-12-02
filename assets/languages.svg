@@ -1,19 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="720" height="330" viewBox="0 0 720 330" role="img" aria-label="Linguagens mais usadas nos repositórios pessoais">
-  <rect width="720" height="330" rx="16" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
-  <text x="28" y="44" fill="#e6edf3" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="21" font-weight="700">MOST USED LANGUAGES</text>
-  <text x="28" y="70" fill="#8b949e" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">Repositórios pessoais · volume de código</text>
-  <rect x="28" y="90" width="664" height="14" rx="7" fill="#21262d"/>
-  <rect x="28" y="90" width="635" height="14" rx="7" fill="#3178c6"/>
-  <rect x="663" y="90" width="11" height="14" fill="#4f5d95"/>
-  <rect x="674" y="90" width="6" height="14" fill="#563d7c"/>
-  <rect x="680" y="90" width="6" height="14" fill="#336791"/>
-  <rect x="686" y="90" width="6" height="14" rx="3" fill="#5391fe"/>
-  <g fill="#e6edf3" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15">
-    <circle cx="36" cy="140" r="6" fill="#3178c6"/><text x="52" y="145">TypeScript</text><text x="660" y="145" text-anchor="end">95,7%</text>
-    <circle cx="36" cy="174" r="6" fill="#4f5d95"/><text x="52" y="179">PHP</text><text x="660" y="179" text-anchor="end">1,7%</text>
-    <circle cx="36" cy="208" r="6" fill="#563d7c"/><text x="52" y="213">CSS</text><text x="660" y="213" text-anchor="end">0,9%</text>
-    <circle cx="36" cy="242" r="6" fill="#336791"/><text x="52" y="247">PLpgSQL</text><text x="660" y="247" text-anchor="end">0,8%</text>
-    <circle cx="36" cy="276" r="6" fill="#5391fe"/><text x="52" y="281">Outros</text><text x="660" y="281" text-anchor="end">0,9%</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="390" viewBox="0 0 720 390" role="img" aria-label="Áreas de atuação e tecnologias">
+  <rect width="720" height="390" rx="16" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+  <text x="28" y="44" fill="#e6edf3" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="21" font-weight="700">LINGUAGENS E TECNOLOGIAS</text>
+  <text x="28" y="70" fill="#8b949e" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">Áreas de atuação em projetos produtivos</text>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+    <text x="28" y="104" fill="#c9d1d9" font-size="14">Front-end</text>
+    <rect x="28" y="112" width="430" height="12" rx="6" fill="#3178c6"/>
+    <rect x="458" y="112" width="120" height="12" fill="#61dafb"/>
+    <rect x="578" y="112" width="114" height="12" rx="6" fill="#06b6d4"/>
+    <text x="28" y="146" fill="#6e7681" font-size="12">TypeScript · Next.js · React · Tailwind</text>
+
+    <text x="28" y="180" fill="#c9d1d9" font-size="14">Back-end e APIs</text>
+    <rect x="28" y="188" width="280" height="12" rx="6" fill="#339933"/>
+    <rect x="308" y="188" width="200" height="12" fill="#e34c26"/>
+    <rect x="508" y="188" width="184" height="12" rx="6" fill="#f1e05a"/>
+    <text x="28" y="222" fill="#6e7681" font-size="12">Node.js · PHP · APIs REST</text>
+
+    <text x="28" y="256" fill="#c9d1d9" font-size="14">Dados</text>
+    <rect x="28" y="264" width="340" height="12" rx="6" fill="#336791"/>
+    <rect x="368" y="264" width="200" height="12" rx="6" fill="#3ecf8e"/>
+    <rect x="568" y="264" width="124" height="12" rx="6" fill="#68a063"/>
+    <text x="28" y="298" fill="#6e7681" font-size="12">PostgreSQL · Supabase · SQL</text>
+
+    <text x="28" y="332" fill="#c9d1d9" font-size="14">Automação e integrações</text>
+    <rect x="28" y="340" width="260" height="12" rx="6" fill="#ea4b71"/>
+    <rect x="288" y="340" width="220" height="12" fill="#25d366"/>
+    <rect x="508" y="340" width="184" height="12" rx="6" fill="#f7b731"/>
+    <text x="28" y="374" fill="#6e7681" font-size="12">n8n · WhatsApp · pagamentos e gateways</text>
   </g>
-  <text x="28" y="312" fill="#6e7681" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12">TypeScript  ·  PHP  ·  CSS  ·  PLpgSQL  ·  PowerShell  ·  HTML  ·  JavaScript</text>
 </svg>
