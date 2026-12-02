@@ -30,10 +30,10 @@ Full-stack developer focado em **Next.js**, **TypeScript** e automação. Atuo e
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=black)
 
-## 🧩 Tecnologias que uso
+## 📊 Tecnologias
 
 <div align="center">
-  <img src="assets/languages.svg" alt="Tecnologias que uso" width="100%" />
+  <img src="assets/tecnologias.svg" alt="Tecnologias" width="100%" />
 </div>
 
 ## 📚 Currently learning
@@ -46,7 +46,7 @@ Full-stack developer focado em **Next.js**, **TypeScript** e automação. Atuo e
 
 ## 🚀 Projetos
 
-[![cybersecurity-labs](assets/project.svg)](https://github.com/RayronOff/cybersecurity-labs)
+[![cybersecurity-labs](assets/project-card.svg)](https://github.com/RayronOff/cybersecurity-labs)
 
 <div align="center">
   <img src="assets/projects.svg" alt="Projetos em produção" width="100%" />
